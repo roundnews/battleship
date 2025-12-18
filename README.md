@@ -35,10 +35,10 @@ python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install dependencies
-pip install pyglet numpy pillow
+pip install pyglet numpy
 
 # Run the game
-python battleship_pyglet.py
+python battleship.py
 ```
 
 ## Usage
@@ -47,7 +47,7 @@ python battleship_pyglet.py
 ```bash
 ./start_battleship.sh  # Recommended
 # or
-python battleship_pyglet.py
+python battleship.py
 ```
 
 ### Controls
@@ -68,7 +68,7 @@ To enable detailed logging, edit `battleship_highscore.json`:
 ## Gameplay
 
 ### Rules
-1. **Ship Placement**: Manually place 4 ships on your 9x9 grid
+1. **Ship Placement**: Manually place 4 ships on your 8x8 grid
 2. **Combat**: Take turns firing at opponent's ships
 3. **Victory**: First to destroy all enemy ships wins
 
@@ -87,14 +87,16 @@ To enable detailed logging, edit `battleship_highscore.json`:
 ## Configuration
 
 ### Game Settings
-- Board size: 9x9 (fixed)
+- Board size: 8x8 (fixed)
 - Ship count: 4 (fixed)
-- AI difficulty: Random targeting
+- AI difficulty: Easy - Random targeting / Hard - Random and nearby hit targeting
 
 ### Language Support
 Currently supports:
 - Romanian (`ro`)
 - English (`en`)
+- German (`de`)
+- French (`fr`)
 
 ### File Structure
 ```
@@ -126,7 +128,6 @@ battleship/
 ```python
 pyglet>=2.0          # GUI framework
 numpy>=1.20          # Array operations
-Pillow>=8.0          # Image processing (future use)
 ```
 
 ### Running Tests
@@ -135,7 +136,7 @@ Pillow>=8.0          # Image processing (future use)
 python -m pytest
 
 # Integration tests
-python battleship_pyglet.py --test
+python battleship.py --test
 ```
 
 ### Extending the Game
@@ -176,8 +177,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 **Mazilu Mircea**
 
-- GitHub: [yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [roundnews](https://github.com/roundnews/)
+- Email: iulius@roundnews.com
 
 ---
 

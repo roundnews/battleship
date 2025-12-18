@@ -40,7 +40,7 @@ python -m pip install --upgrade pip
 
 # Install requirements
 echo "📦 Installing requirements..."
-pip install pyglet numpy pillow
+pip install pyglet numpy
 
 # Check if installation was successful
 if [ $? -eq 0 ]; then
@@ -55,13 +55,11 @@ echo "🎮 Starting Battleship Game..."
 echo "=================================="
 
 # Try to run the Pyglet version first with full console output
-echo "📋 Running Pyglet version (GUI)..."
-if python battleship_pyglet.py; then
+echo "📋 Running battleship.py..."
+if python battleship.py; then
     echo "✅ Game started successfully!"
 else
-    echo "⚠️  Pyglet version had issues, trying text version..."
-    echo "📋 Running Text version..."
-    python battleship_text.py
+    echo "⚠️  Runtime error, please check console for more details..."
 fi
 
 # Deactivate virtual environment
